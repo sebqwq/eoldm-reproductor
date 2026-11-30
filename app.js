@@ -256,7 +256,17 @@
     }
   }
 
+  const THEMES = new Set(["default", "cosmic", "sepia"]);
+
+  function applyTheme(song) {
+    const theme = THEMES.has(song?.theme) ? song.theme : "default";
+    if (document.body.dataset.theme !== theme) {
+      document.body.dataset.theme = theme;
+    }
+  }
+
   function applySongData(song) {
+    applyTheme(song);
     currentTitle.textContent = song.title || `Canción ${currentIndex + 1}`;
     currentDescription.textContent = song.description || song.artist || "Descripción";
     cover.src = song.cover || defaultCover;
@@ -278,6 +288,7 @@
 
   function loadSong(index, autoplay = false) {
     if (!songs.length) {
+      document.body.dataset.theme = "default";
       currentTitle.textContent = "Sin canciones";
       currentDescription.textContent = "Edita songs.js para agregar tu música";
       cover.src = defaultCover;

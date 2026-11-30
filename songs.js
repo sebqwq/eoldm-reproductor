@@ -10,6 +10,7 @@
   - leftIcon:     Icono a la izquierda. Puede ser emoji/texto ("🎵", "01") o una ruta/URL
                   de imagen/svg ("./assets/icono.svg").
   - arrow:        Dirección de la flecha derecha: "up", "down", "left" o "right".
+  - theme:        Fondo visual de la canción: "cosmic" (negro con estrellas), "sepia" (gris/café) o "default" (color actual).
   - hasLyrics:    true/false. Si es false o no hay letras, el botón de letras se desactiva.
   - lyrics:       Texto de letras. Puede ser un string o un arreglo de columnas:
                   lyrics: ["columna 1...", "columna 2..."]
@@ -25,6 +26,7 @@ window.PLAYER_CONFIG = {
       cover: "./assets/eoldm/emp.png",
       leftIcon: "♪",
       arrow: "right",
+      theme: "cosmic",
       hasLyrics: true,
       lyrics: [
         `mar
@@ -65,6 +67,7 @@ tan profundo está.`,
       cover: "./assets/eoldm/intro.png",
       leftIcon: "●",
       arrow: "up",
+      theme: "cosmic",
     },
     {
       title: "ill be here, for you, for me, for ever",
@@ -73,6 +76,7 @@ tan profundo está.`,
       cover: "./assets/eoldm/ibh.png",
       leftIcon: "●",
       arrow: "up",
+      theme: "default",
     },
     {
       title: "amarte",
@@ -89,6 +93,7 @@ tan profundo está.`,
       cover: "./assets/eoldm/falsa_philia.png",
       leftIcon: "●",
       arrow: "up",
+      theme: "sepia",
     },
     {
       title: "el arte de no poder cambiar el mundo",
@@ -200,6 +205,7 @@ de amar`,
       cover: "./assets/eoldm/seguir.png",
       leftIcon: "●",
       arrow: "up",
+      theme: "sepia",
     },
     {
       title: "cosmos",
@@ -208,6 +214,7 @@ de amar`,
       cover: "./assets/eoldm/cosmos.png",
       leftIcon: "●",
       arrow: "up",
+      theme: "cosmic",
     },
     {
       title: "despues de la tormenta",
