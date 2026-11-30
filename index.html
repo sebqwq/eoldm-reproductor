@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reproductor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="player-card" aria-label="Reproductor de música">
+        <div class="player-main">
+          <header class="player-header">
+            <div class="brand-mark" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <p class="eyebrow">Vin</p>
+            <h1>el otro lado del mundo</h1>
+          </header>
+
+          <div class="now-playing">
+            <div class="cover-wrap">
+              <img id="cover" class="cover" src="" alt="Portada de la canción" />
+            </div>
+            <div class="now-playing-meta">
+              <p class="now-label">Reproduciendo</p>
+              <h2 id="current-title" class="current-title"></h2>
+              <p id="current-description" class="current-description"></p>
+            </div>
+          </div>
+
+          <section id="lyrics-panel" class="lyrics-panel" hidden aria-label="Letras">
+            <div class="lyrics-head">
+              <p>Letras</p>
+              <button id="lyrics-close-btn" class="lyrics-close-btn" type="button" aria-label="Cerrar letras">Cerrar</button>
+            </div>
+            <div id="lyrics-content" class="lyrics-content"></div>
+          </section>
+
+          <div class="player-bottom">
+            <div class="progress-block">
+              <input
+                id="progress"
+                class="progress"
+                type="range"
+                min="0"
+                max="1000"
+                value="0"
+                aria-label="Progreso de la canción"
+              />
+              <div class="time-row">
+                <span id="current-time">0:00</span>
+                <span id="current-duration">0:00</span>
+              </div>
+            </div>
+
+            <div class="controls" aria-label="Controles">
+              <button id="lyrics-btn" class="control-btn" type="button" aria-label="Letras" aria-pressed="false" title="Letras" disabled>
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 6h16"></path>
+                  <path d="M4 12h10"></path>
+                  <path d="M4 18h16"></path>
+                  <path d="M17 10l3 3-3 3"></path>
+                </svg>
+              </button>
+              <button id="prev-btn" class="control-btn" type="button" aria-label="Anterior">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zm3.5 7 8.5 7V5z" fill="currentColor"/></svg>
+              </button>
+              <button id="play-btn" class="control-btn play-btn" type="button" aria-label="Reproducir">
+                <svg id="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+              </button>
+              <button id="next-btn" class="control-btn" type="button" aria-label="Siguiente">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h2v14h-2zM6 19l8.5-7L6 5z" fill="currentColor"/></svg>
+              </button>
+              <button id="loop-btn" class="control-btn" type="button" aria-label="Repetir" aria-pressed="false" title="Repetir">
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 2l4 4-4 4"></path>
+                  <path d="M3 11v-1a4 4 0 0 1 4-4h14"></path>
+                  <path d="M7 22l-4-4 4-4"></path>
+                  <path d="M21 13v1a4 4 0 0 1-4 4H3"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="playlist-panel" aria-label="Lista de canciones">
+          <div class="playlist-head">
+            <p>Lista</p>
+            <p id="playlist-count"></p>
+          </div>
+          <ul id="playlist" class="playlist"></ul>
+        </aside>
+      </section>
+    </main>
+
+    <audio id="audio" preload="metadata"></audio>
+
+    <script src="./songs.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
