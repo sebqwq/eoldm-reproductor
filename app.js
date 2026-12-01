@@ -22,6 +22,7 @@
   const playlistCount = document.getElementById("playlist-count");
   const playIcon = document.getElementById("play-icon");
   const nowPlaying = document.querySelector(".now-playing");
+  const playerCard = document.querySelector(".player-card");
 
   const THEMES = new Set(["default", "cosmic", "sepia", "dusk"]);
   const STORAGE_KEY = "eoldm-player-state-v1";
@@ -246,7 +247,9 @@
     lyricsBtn.setAttribute("aria-pressed", String(available && lyricsOpen));
 
     if (!available) lyricsOpen = false;
-    lyricsPanel.hidden = !(available && lyricsOpen);
+    const showLyrics = available && lyricsOpen;
+    lyricsPanel.hidden = !showLyrics;
+    playerCard?.classList.toggle("lyrics-visible", showLyrics);
     if (available) renderLyrics(song);
   }
 
