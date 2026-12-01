@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 50 50" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g id="Mesa-de-trabajo13" affinity:id="Mesa de trabajo13" transform="matrix(0.026042,0,0,0.046296,51.302083,0)">
+        <rect x="-1970" y="0" width="1920" height="1080" style="fill:none;"/>
+        <g transform="matrix(85.826884,0,0,48.277622,-3215.348535,-4032.054756)">
+            <g transform="matrix(0.47243,0,0,0.47243,37.204292,8.268504)">
+                <g transform="matrix(0.147682,0,0,0.147682,-103.893679,-197.593796)">
+                    <path d="M476.592,2673.454L433.518,2716.528L397.855,2680.866L441.544,2637.177C440.834,2633.899 440.461,2630.497 440.461,2627.008C440.461,2600.567 461.927,2579.101 488.368,2579.101C514.808,2579.101 536.275,2600.567 536.275,2627.008C536.275,2653.448 514.808,2674.915 488.368,2674.915C484.305,2674.915 480.36,2674.408 476.592,2673.454Z" style="fill:none;stroke:black;stroke-width:14.11px;"/>
+                </g>
+                <g transform="matrix(-0.026017,-0,0,-0.026017,6.097496,233.67336)">
+                    <circle cx="911.634" cy="2208.379" r="271.936" style="fill:none;stroke:black;stroke-width:80.1px;"/>
+                </g>
+                <g transform="matrix(-0.011541,-0.011541,0.018397,-0.018397,-48.352733,220.926871)">
+                    <path d="M827.368,2284.072L827.368,2629.853L371.024,2629.853L371.024,2279.138" style="fill:none;stroke:black;stroke-width:95.96px;"/>
+                </g>
+                <g transform="matrix(0.032364,0,0,0.032364,-51.204214,150.615056)">
+                    <path d="M763.825,1059.494L875.282,948.037" style="fill:none;stroke:black;stroke-width:64.39px;"/>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

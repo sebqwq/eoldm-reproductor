@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 50 50" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g id="Mesa-de-trabajo13" affinity:id="Mesa de trabajo13" transform="matrix(0.026042,0,0,0.046296,51.302083,0)">
+        <rect x="-1970" y="0" width="1920" height="1080" style="fill:none;"/>
+        <g transform="matrix(132.977109,0,0,74.799624,-4222.543061,-3117.656393)">
+            <g transform="matrix(0.147682,0,0,0.147682,-95.528559,-50.367687)">
+                <path d="M791.496,655.742C774.446,674.29 780.23,695.459 791.496,717.257" style="fill:none;stroke:black;stroke-width:6.67px;"/>
+            </g>
+            <g transform="matrix(0.147682,0,0,0.147682,-95.329974,-51.517384)">
+                <circle cx="815.13" cy="658.499" r="23.634" style="fill:none;stroke:black;stroke-width:6.67px;"/>
+            </g>
+            <g transform="matrix(0.048395,0,0,0.048395,-13.15072,16.765143)">
+                <path d="M827.368,670.652L845.398,688.681" style="fill:none;stroke:black;stroke-width:20.34px;"/>
+            </g>
+            <g transform="matrix(0.030623,0,0,0.030623,2.426156,27.401102)">
+                <path d="M827.368,670.652L845.398,688.681" style="fill:none;stroke:black;stroke-width:32.15px;"/>
+            </g>
+        </g>
+    </g>
+</svg>

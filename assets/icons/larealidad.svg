@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 50 50" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g id="Mesa-de-trabajo13" affinity:id="Mesa de trabajo13" transform="matrix(0.026042,0,0,0.046296,51.302083,0)">
+        <rect x="-1970" y="0" width="1920" height="1080" style="fill:none;"/>
+        <g transform="matrix(51.529643,-4.720492,8.391986,28.985424,-3166.966588,-3920.140451)">
+            <path d="M20.074,164.383C19.784,164.765 19.466,165.129 19.121,165.47C17.218,167.347 14.637,168.402 11.947,168.402C9.257,168.402 6.676,167.347 4.774,165.47C2.871,163.592 1.802,161.046 1.802,158.39L1.802,144.679L22.092,144.679L22.092,146.397C26.991,146.528 30.928,150.545 30.928,155.475C30.928,160.487 26.858,164.557 21.846,164.557C21.24,164.557 20.647,164.497 20.074,164.383ZM22.092,149.759L22.092,158.39C22.092,159.348 21.953,160.291 21.686,161.194C21.739,161.196 21.793,161.197 21.846,161.197C25.004,161.197 27.568,158.633 27.568,155.475C27.568,152.4 25.136,149.888 22.092,149.759Z" style="fill:none;stroke:black;stroke-width:1.48px;"/>
+        </g>
+    </g>
+</svg>

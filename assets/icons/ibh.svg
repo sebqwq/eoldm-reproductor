@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 50 50" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-miterlimit:10;">
+    <g id="Mesa-de-trabajo13" affinity:id="Mesa de trabajo13" transform="matrix(0.026042,0,0,0.046296,51.302083,0)">
+        <rect x="-1970" y="0" width="1920" height="1080" style="fill:none;"/>
+        <clipPath id="_clip1">
+            <rect x="-1970" y="0" width="1920" height="1080"/>
+        </clipPath>
+        <g clip-path="url(#_clip1)">
+            <g transform="matrix(68.172901,0,0,38.347257,-2472.008967,-752.521281)">
+                <g transform="matrix(0.819069,0,0,0.819069,6.954227,2.559952)">
+                    <path d="M34.885,39.034C33.473,42.597 29.996,45.117 25.93,45.117C21.865,45.117 18.388,42.597 16.975,39.034" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:1.2px;"/>
+                </g>
+                <g transform="matrix(0.819069,0,0,0.819069,6.954227,2.559952)">
+                    <path d="M0.5,43.936C4.689,36.319 16.102,37.759 18.268,46.178" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:1.2px;"/>
+                </g>
+                <g transform="matrix(0.819069,0,0,0.819069,6.954227,2.559952)">
+                    <path d="M30.164,38.841C30.164,40.955 28.45,42.669 26.336,42.669C24.222,42.669 22.509,40.955 22.509,38.841C22.509,36.727 24.222,35.014 26.336,35.014C28.45,35.014 30.164,36.727 30.164,38.841Z" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:1.2px;stroke-linecap:butt;"/>
+                </g>
+                <g transform="matrix(0.819069,0,0,0.819069,6.954227,2.559952)">
+                    <path d="M14.614,34.181C14.35,36.278 12.435,37.764 10.338,37.499C8.24,37.234 6.755,35.32 7.019,33.222C7.284,31.125 9.199,29.64 11.296,29.904C13.393,30.169 14.879,32.083 14.614,34.181Z" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:1.2px;stroke-linecap:butt;"/>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

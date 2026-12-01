@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 50 50" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-miterlimit:10;">
+    <g id="Mesa-de-trabajo13" affinity:id="Mesa de trabajo13" transform="matrix(0.026042,0,0,0.046296,51.302083,0)">
+        <rect x="-1970" y="0" width="1920" height="1080" style="fill:none;"/>
+        <clipPath id="_clip1">
+            <rect x="-1970" y="0" width="1920" height="1080"/>
+        </clipPath>
+        <g clip-path="url(#_clip1)">
+            <g transform="matrix(80.510775,0,0,45.287311,-2924.636445,68.10797)">
+                <path d="M13.025,21.039C14.437,17.476 17.914,14.957 21.979,14.957C26.045,14.957 29.522,17.476 30.934,21.039" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.98px;"/>
+                <g transform="matrix(1.142932,0,0,1.142932,-1.063249,-1.553599)">
+                    <path d="M22.644,14.979L22.644,6.76" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.86px;stroke-linecap:butt;"/>
+                </g>
+                <g transform="matrix(0.095709,0.01801,-0.01801,0.095709,-47.017399,-44.717573)">
+                    <path d="M765.332,350.407C754.261,348.923 742.578,348.887 730.166,350.583C741.088,326.847 767.613,314.538 792.79,321.522C802.486,324.211 810.88,329.457 817.372,336.374C824.803,329.038 834.13,323.472 844.788,320.516C874.581,312.252 905.97,326.818 918.894,354.905C904.23,352.902 890.428,352.941 877.346,354.688C895.594,364.818 906.656,385.063 904.468,406.632C875.777,383.987 842.069,378.794 813.032,378.68C783.995,378.566 751.978,388.797 730.247,405.949C727.756,381.398 742.432,358.563 765.332,350.407Z" style="fill:none;stroke:black;stroke-width:10.11px;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

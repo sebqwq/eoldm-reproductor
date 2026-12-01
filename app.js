@@ -23,12 +23,18 @@
   const playIcon = document.getElementById("play-icon");
   const nowPlaying = document.querySelector(".now-playing");
 
+  const THEMES = new Set(["default", "cosmic", "sepia", "dusk"]);
+  const STORAGE_KEY = "eoldm-player-state-v1";
+  const NAME_PREFIX = "eoldm-player-state-v1:";
+
   let currentIndex = 0;
   let isSeeking = false;
   let isLooping = false;
   let lyricsOpen = false;
   let songChangeTimer = 0;
   let previousIndex = -1;
+  let pendingSeekTime = 0;
+  let lastStateSave = 0;
 
   const arrowMap = {
     right: "M9 6l6 6-6 6",
@@ -68,6 +74,58 @@
     const s = total % 60;
     if (h > 0) return `${h}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
     return `${m}:${String(s).padStart(2, "0")}`;
+  }
+
+  function parseState(raw) {
+    if (!raw) return null;
+    try {
+      const data = JSON.parse(raw);
+      return data && typeof data === "object" ? data : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function readSavedState() {
+    try {
+      if (window.name.startsWith(NAME_PREFIX)) {
+        const fromName = parseState(window.name.slice(NAME_PREFIX.length));
+        if (fromName) return fromName;
+      }
+    } catch {
+      // window.name no disponible.
+    }
+    try {
+      return parseState(localStorage.getItem(STORAGE_KEY));
+    } catch {
+      // localStorage puede no estar disponible (modo privado, file:// restringido).
+      return null;
+    }
+  }
+
+  function saveState() {
+    const state = JSON.stringify({
+      index: currentIndex,
+      theme: document.body.dataset.theme || "default",
+      time: pendingSeekTime > 0 ? pendingSeekTime : Number.isFinite(audio.currentTime) ? audio.currentTime : 0,
+    });
+    // window.name sobrevive a recargas incluso abriendo el archivo con file://,
+    // donde algunos navegadores descartan localStorage al recargar.
+    try {
+      window.name = NAME_PREFIX + state;
+    } catch {
+      // ignore
+    }
+    try {
+      localStorage.setItem(STORAGE_KEY, state);
+    } catch {
+      // ignore
+    }
+    lastStateSave = Date.now();
+  }
+
+  function saveStateThrottled() {
+    if (Date.now() - lastStateSave >= 1000) saveState();
   }
 
   const durationProbeCache = new Map();
@@ -256,8 +314,6 @@
     }
   }
 
-  const THEMES = new Set(["default", "cosmic", "sepia"]);
-
   function applyTheme(song) {
     const theme = THEMES.has(song?.theme) ? song.theme : "default";
     if (document.body.dataset.theme !== theme) {
@@ -303,6 +359,7 @@
       previousIndex = currentIndex;
       currentIndex = nextIndex;
       applySongData(songs[currentIndex]);
+      saveState();
       if (autoplay) {
         audio.play().catch(() => {
           setPlayIcon(false);
@@ -395,16 +452,29 @@
     }
     isSeeking = false;
     updateProgress();
+    saveState();
   });
 
   audio.addEventListener("play", () => setPlayIcon(true));
-  audio.addEventListener("pause", () => setPlayIcon(false));
-  audio.addEventListener("timeupdate", updateProgress);
+  audio.addEventListener("pause", () => {
+    setPlayIcon(false);
+    saveState();
+  });
+  audio.addEventListener("timeupdate", () => {
+    updateProgress();
+    saveStateThrottled();
+  });
   audio.addEventListener("loadedmetadata", () => {
     const song = songs[currentIndex];
     if (song && Number.isFinite(audio.duration) && audio.duration > 0) {
       song.fileDuration = audio.duration;
       durationProbeCache.set(song.src, Promise.resolve(audio.duration));
+    }
+    if (pendingSeekTime > 0) {
+      const maxTime = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : pendingSeekTime;
+      audio.currentTime = Math.min(pendingSeekTime, maxTime);
+      pendingSeekTime = 0;
+      saveState();
     }
     currentDuration.textContent = formatTime(audio.duration);
     renderPlaylist();
@@ -418,7 +488,27 @@
     setPlayIcon(false);
   });
 
+  window.addEventListener("pagehide", saveState);
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) saveState();
+  });
+
   syncLoopUI();
-  loadSong(0, false);
+
+  const savedState = readSavedState();
+  const savedIndex = Number.isInteger(savedState?.index) ? savedState.index : 0;
+  currentIndex = Math.min(Math.max(savedIndex, 0), Math.max(songs.length - 1, 0));
+  const savedTheme = THEMES.has(savedState?.theme) ? savedState.theme : null;
+  pendingSeekTime = Number.isFinite(savedState?.time) && savedState.time > 0 ? savedState.time : 0;
+
+  loadSong(currentIndex, false);
+  if (savedTheme) {
+    document.body.dataset.theme = savedTheme;
+    saveState();
+  }
+  void document.body.offsetWidth;
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => document.body.classList.remove("theme-instant"));
+  });
   probeAllDurations();
 })();
